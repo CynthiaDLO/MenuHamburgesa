@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Praktika 2</string>
+    <string name="panel_interactivo">Panel interaktiv</string>
+
+    <string name="mensaje_principal">Zhvillimi i aplikacioneve mobile</string>
+    <string name="mensaje_secundario">Aplikacionet mobile të zhvilluara në Kotlin janë programe të krijuara për të funksionuar në pajisje Android si telefona dhe tableta. Kotlin është një gjuhë programimi moderne, zyrtare për zhvillimin Android, që lejon krijimin e aplikacioneve në mënyrë më të thjeshtë, më të sigurt dhe më efikase.
+
+Me Kotlin është e mundur të zhvillohen ndërfaqe vizuale, të menaxhohen të dhënat, të lidhet me internetin dhe të përdoren veçori të pajisjes si kamera, GPS, mesazhet ose emaili. Përveç kësaj, Kotlin integrohet në mënyrë të përkryer me Android Studio dhe bibliotekat Android, duke e bërë më të lehtë krijimin e aplikacioneve të shpejta, moderne dhe me performancë të mirë.
+
+Sot, shumë aplikacione mobile përdorin Kotlin sepse zvogëlon gabimet në kod, rrit produktivitetin e zhvilluesve dhe lejon krijimin e aplikacioneve më të lehta për mirëmbajtje dhe më të shkallëzueshme.</string>
+
+    <string name="descripcion_imagen">Imazhi kryesor</string>
+    <string name="Carrusel">Karuseli i imazheve</string>
+    <string name="descripcion_carrusel">Imazh i karuselit</string>
+
+    <string name="language_spanish">Spanjisht</string>
+    <string name="language_english">Anglisht</string>
+    <string name="language_albanian">Shqip</string>
+
+    <string name="menu_open_browser">Hap shfletuesin</string>
+    <string name="menu_send_email">Dërgo email</string>
+    <string name="menu_add_contact">Shto kontakt</string>
+    <string name="menu_settings">Cilësimet</string>
+    <string name="menu_close_app">Mbyll aplikacionin</string>
+
+    <string name="bienvenido">Mirë se vini</string>
+    <string name="explora_funciones">Eksploro funksione, imazhe dhe qasje të shpejta.</string>
+
+    <string name="correo">Email</string>
+    <string name="contacto_rapido">Kontakt i shpejtë</string>
+
+    <string name="web">Web</string>
+    <string name="abrir_pagina">Hap faqen</string>
+
+    <string name="contacto">Kontakt</string>
+    <string name="guardar_datos">Ruaj të dhënat</string>
+
+    <string name="ajustes">Cilësime</string>
+    <string name="configuracion">Konfigurim</string>
+
+    <string name="indicador_actividad">Tregues aktiviteti</string>
+    <string name="toques_registrados">Prekje të regjistruara</string>
+    <string name="tocar">Prek</string>
+
+    <string name="galeria_horizontal">Galeri horizontale e imazheve</string>
+    <string name="informacion">Informacion</string>
+
+    <string name="email_subject">Kontakt nga Practica2</string>
+    <string name="email_body">Përshëndetje, po ju kontaktoj nga aplikacioni im.</string>
+
+    <string name="toast_no_email_app">Nuk u gjet një aplikacion emaili</string>
+    <string name="toast_no_browser">Nuk ka shfletues të disponueshëm</string>
+    <string name="toast_no_contacts">Nuk u hap ekrani i kontakteve</string>
+    <string name="toast_no_settings">Nuk u hapën Cilësimet</string>
+</resources>

@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Practica 2</string>
+    <string name="panel_interactivo">Panel interactivo</string>
+
+    <string name="mensaje_principal">Desarrollo de aplicaciones móviles</string>
+    <string name="mensaje_secundario">Las aplicaciones móviles desarrolladas en Kotlin son programas diseñados para ejecutarse en dispositivos Android como teléfonos y tabletas. Kotlin es un lenguaje de programación moderno, oficial para el desarrollo de Android, que permite crear aplicaciones de forma más sencilla, segura y eficiente.
+
+Con Kotlin es posible desarrollar interfaces visuales, manejar datos, conectarse a internet y utilizar funciones del dispositivo como cámara, GPS, mensajes o correo electrónico. Además, Kotlin se integra perfectamente con Android Studio y con las bibliotecas de Android, lo que facilita la creación de aplicaciones rápidas, modernas y con buen rendimiento.
+
+Hoy en día muchas aplicaciones móviles utilizan Kotlin porque reduce errores en el código, mejora la productividad de los desarrolladores y permite construir aplicaciones más mantenibles y escalables.</string>
+
+    <string name="descripcion_imagen">Imagen principal</string>
+    <string name="Carrusel">Carrusel de imágenes</string>
+    <string name="descripcion_carrusel">Imagen del carrusel</string>
+
+    <string name="language_spanish">Español</string>
+    <string name="language_english">English</string>
+    <string name="language_albanian">Albanés</string>
+
+    <string name="menu_open_browser">Abrir navegador</string>
+    <string name="menu_send_email">Enviar correo</string>
+    <string name="menu_add_contact">Agregar contacto</string>
+    <string name="menu_settings">Configuración</string>
+    <string name="menu_close_app">Cerrar app</string>
+
+    <string name="bienvenido">Bienvenido</string>
+    <string name="explora_funciones">Explora funciones, imágenes y accesos rápidos.</string>
+
+    <string name="correo">Correo</string>
+    <string name="contacto_rapido">Contacto rápido</string>
+
+    <string name="web">Web</string>
+    <string name="abrir_pagina">Abrir página</string>
+
+    <string name="contacto">Contacto</string>
+    <string name="guardar_datos">Guardar datos</string>
+
+    <string name="ajustes">Ajustes</string>
+    <string name="configuracion">Configuración</string>
+
+    <string name="indicador_actividad">Indicador de actividad</string>
+    <string name="toques_registrados">Toques registrados</string>
+    <string name="tocar">Tocar</string>
+
+    <string name="galeria_horizontal">Galería horizontal de imágenes</string>
+    <string name="informacion">Información</string>
+
+    <string name="email_subject">Contacto desde Practica2</string>
+    <string name="email_body">Hola, te contacto desde mi aplicación.</string>
+
+    <string name="toast_no_email_app">No se encontró una aplicación de correo</string>
+    <string name="toast_no_browser">No hay navegador disponible</string>
+    <string name="toast_no_contacts">No se pudo abrir la pantalla de contactos</string>
+    <string name="toast_no_settings">No se pudo abrir Configuración</string>
+</resources>

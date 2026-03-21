@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Practice 2</string>
+    <string name="panel_interactivo">Interactive panel</string>
+
+    <string name="mensaje_principal">Mobile application development</string>
+    <string name="mensaje_secundario">Mobile applications developed in Kotlin are programs designed to run on Android devices such as phones and tablets. Kotlin is a modern programming language, officially supported for Android development, that allows applications to be created in a simpler, safer, and more efficient way.
+
+With Kotlin, it is possible to build visual interfaces, manage data, connect to the internet, and use device features such as the camera, GPS, messages, or email. In addition, Kotlin integrates perfectly with Android Studio and Android libraries, making it easier to create fast, modern applications with good performance.
+
+Today, many mobile applications use Kotlin because it reduces coding errors, improves developer productivity, and allows the creation of more maintainable and scalable applications.</string>
+
+    <string name="descripcion_imagen">Main image</string>
+    <string name="Carrusel">Image carousel</string>
+    <string name="descripcion_carrusel">Carousel image</string>
+
+    <string name="language_spanish">Spanish</string>
+    <string name="language_english">English</string>
+    <string name="language_albanian">Albanian</string>
+
+    <string name="menu_open_browser">Open browser</string>
+    <string name="menu_send_email">Send email</string>
+    <string name="menu_add_contact">Add contact</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_close_app">Close app</string>
+
+    <string name="bienvenido">Welcome</string>
+    <string name="explora_funciones">Explore features, images, and quick access options.</string>
+
+    <string name="correo">Email</string>
+    <string name="contacto_rapido">Quick contact</string>
+
+    <string name="web">Web</string>
+    <string name="abrir_pagina">Open page</string>
+
+    <string name="contacto">Contact</string>
+    <string name="guardar_datos">Save data</string>
+
+    <string name="ajustes">Settings</string>
+    <string name="configuracion">Configuration</string>
+
+    <string name="indicador_actividad">Activity indicator</string>
+    <string name="toques_registrados">Recorded taps</string>
+    <string name="tocar">Tap</string>
+
+    <string name="galeria_horizontal">Horizontal image gallery</string>
+    <string name="informacion">Information</string>
+
+    <string name="email_subject">Contact from Practica2</string>
+    <string name="email_body">Hello, I am contacting you from my application.</string>
+
+    <string name="toast_no_email_app">No email application was found</string>
+    <string name="toast_no_browser">No browser available</string>
+    <string name="toast_no_contacts">Could not open the contacts screen</string>
+    <string name="toast_no_settings">Could not open Settings</string>
+</resources>
